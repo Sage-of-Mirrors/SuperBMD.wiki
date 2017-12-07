@@ -3,5 +3,5 @@ Welcome to the SuperBMD wiki! This wiki aims to document how to use SuperBMD, as
 # Table of Contents
 * [[A brief overview|Binary-Model]]
   * [[An in-depth look at the format|Format-Specification]]
-* [[Tutorial for Blender]]
-* [[Tutorial for 3DSMax]]
+* [[Tutorial for Blender|Blender-Tutorial]]
+* [[Tutorial for 3DSMax|3DSMax-Tutorial]]
