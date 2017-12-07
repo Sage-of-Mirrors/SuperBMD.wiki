@@ -1,4 +1,4 @@
-The BMD format is part of Nintendo's J3D library, which they used in first-party games developed for the GameCube and the Nintendo Wii. The earliest known usage of the BMD format is in the GameCube's BIOS, where it is used for both the boot animation and the menu background. These models carry the magic `J3D1bmd1`, confirming that they are from the earliest version of the format.
+The Binary Model (BMD) format is part of Nintendo's J3D library, which they used in first-party games developed for the GameCube and the Nintendo Wii. The earliest known usage of the BMD format is in the GameCube's BIOS, where it is used for both the boot animation and the menu background. These models carry the magic `J3D1bmd1`, confirming that they are from the earliest version of the format.
 
 BMD later appeared in <i>Luigi's Mansion</i> (GameCube, 2001), though it was only used for models that required complex rendering effects. *Luigi's Mansion* primarily relies on the BIN format for map models and the MDL format for skinned character meshes. These formats appear to be distinct from BMD, and may have been developed before it was created.
 
