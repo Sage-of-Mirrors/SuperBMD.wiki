@@ -12,7 +12,7 @@ The following games are known to use BMD as their primary model format:
 ## BDL
 A second version of the format, called BDL, was also developed. This format includes an additional section of data, MDL3, which contains graphic display lists for the GameCube's graphics hardware. These display lists consist of BP and XF commands, and together with the model's materials, augment how the model is rendered. This is the only difference between BMD and BDL; a BDL can be properly loaded and rendered as a BMD with minor adjustments.
 
-The <i>Super Mario Galaxy</i> games were the first to use BDL as their main model format, but it was present as far back as <i>The Legend of Zelda: The Wind Waker</i> in 2002. <i>The Wind Waker</i> began development using BMD. However, for an unknown reason, the developers eventually switched to using BDL as the primary model format. While some earlier meshes are still in the BMD format, the majority of them are stored as BDLs.
+<i>The Legend of Zelda: The Wind Waker</i> was the first game to make use of BDL. It began development using BMD, but for an unknown reason, the developers switched to BDL half way through the game's development. While some earlier meshes are still in the BMD format, the majority of them are stored as BDLs. BDL was later used as the main model format in the <i>Super Mario Galaxy</i> games.
 
 The following games are known to use BDL as their primary format:
 
